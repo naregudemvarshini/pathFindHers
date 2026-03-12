@@ -4,50 +4,50 @@
 
 @layer base {
   :root {
-    --background: 280 60% 6%;
-    --foreground: 300 20% 95%;
+    --background: 240 30% 96%;
+    --foreground: 240 20% 20%;
 
-    --card: 280 40% 12%;
-    --card-foreground: 300 20% 95%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 20% 20%;
 
-    --popover: 280 40% 12%;
-    --popover-foreground: 300 20% 95%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 20% 20%;
 
-    --primary: 280 80% 65%;
+    --primary: 280 55% 68%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 330 70% 55%;
+    --secondary: 340 50% 72%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 280 30% 18%;
-    --muted-foreground: 280 15% 60%;
+    --muted: 240 20% 90%;
+    --muted-foreground: 240 10% 50%;
 
-    --accent: 310 75% 60%;
+    --accent: 200 60% 72%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 60% 65%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 280 30% 22%;
-    --input: 280 30% 20%;
-    --ring: 280 80% 65%;
+    --border: 240 15% 85%;
+    --input: 240 15% 88%;
+    --ring: 280 55% 68%;
 
     --radius: 1rem;
 
-    --glass-bg: 280 40% 15%;
-    --glass-border: 280 40% 30%;
-    --gradient-start: 280 80% 55%;
-    --gradient-mid: 310 75% 55%;
-    --gradient-end: 340 80% 60%;
+    --glass-bg: 260 30% 95%;
+    --glass-border: 260 20% 82%;
+    --gradient-start: 280 55% 75%;
+    --gradient-mid: 320 50% 75%;
+    --gradient-end: 340 55% 78%;
 
-    --sidebar-background: 280 40% 10%;
-    --sidebar-foreground: 300 20% 95%;
-    --sidebar-primary: 280 80% 65%;
+    --sidebar-background: 260 25% 94%;
+    --sidebar-foreground: 240 20% 20%;
+    --sidebar-primary: 280 55% 68%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 310 75% 60%;
+    --sidebar-accent: 200 60% 72%;
     --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 280 30% 22%;
-    --sidebar-ring: 280 80% 65%;
+    --sidebar-border: 240 15% 85%;
+    --sidebar-ring: 280 55% 68%;
   }
 }
 
@@ -63,11 +63,11 @@
 
 @layer utilities {
   .glass {
-    @apply bg-card/40 backdrop-blur-xl border border-glass-border rounded-2xl shadow-glass;
+    @apply bg-card/60 backdrop-blur-xl border border-glass-border rounded-2xl shadow-glass;
   }
 
   .glass-strong {
-    @apply bg-card/60 backdrop-blur-2xl border border-glass-border rounded-2xl shadow-glass-lg;
+    @apply bg-card/80 backdrop-blur-2xl border border-glass-border rounded-2xl shadow-glass-lg;
   }
 
   .gradient-text {
@@ -75,7 +75,7 @@
   }
 
   .gradient-bg {
-    @apply bg-gradient-to-br from-[hsl(280,80%,55%)] via-[hsl(310,75%,55%)] to-[hsl(340,80%,60%)];
+    @apply bg-gradient-to-br from-[hsl(280,55%,75%)] via-[hsl(320,50%,75%)] to-[hsl(340,55%,78%)];
   }
 
   .gradient-btn {
@@ -87,10 +87,10 @@
 
   .animated-bg {
     background: linear-gradient(-45deg, 
-      hsl(280, 80%, 12%), 
-      hsl(310, 60%, 10%), 
-      hsl(260, 70%, 10%), 
-      hsl(330, 60%, 12%)
+      hsl(280, 40%, 92%), 
+      hsl(320, 35%, 90%), 
+      hsl(200, 45%, 92%), 
+      hsl(340, 40%, 91%)
     );
     background-size: 400% 400%;
     animation: bg-shift 15s ease infinite;
@@ -109,6 +109,6 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px hsl(280 80% 65% / 0.3); }
-  50% { box-shadow: 0 0 40px hsl(280 80% 65% / 0.6); }
+  0%, 100% { box-shadow: 0 0 20px hsl(280 55% 68% / 0.2); }
+  50% { box-shadow: 0 0 40px hsl(280 55% 68% / 0.4); }
 }
