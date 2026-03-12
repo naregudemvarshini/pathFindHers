@@ -68,10 +68,10 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        glass: "0 8px 32px hsl(280 80% 65% / 0.1)",
-        "glass-lg": "0 16px 48px hsl(280 80% 65% / 0.15)",
-        glow: "0 0 20px hsl(280 80% 65% / 0.3)",
-        "glow-lg": "0 0 40px hsl(280 80% 65% / 0.5)",
+        glass: "0 8px 32px hsl(280 55% 68% / 0.08)",
+        "glass-lg": "0 16px 48px hsl(280 55% 68% / 0.12)",
+        glow: "0 0 20px hsl(280 55% 68% / 0.2)",
+        "glow-lg": "0 0 40px hsl(280 55% 68% / 0.35)",
       },
       keyframes: {
         "accordion-down": {

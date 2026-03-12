@@ -26,7 +26,7 @@ const DiscoverMyself = () => {
 
   const toggleSkill = (skill: string) => {
     setSelectedSkills((prev) =>
-      prev.includes(skill) ? prev.filter((s) => s !== skill) : prev.length < 8 ? [...prev, skill] : prev
+      prev.includes(skill) ? prev.filter((s) => s !== skill) : [...prev, skill]
     );
   };
 
@@ -94,7 +94,7 @@ const DiscoverMyself = () => {
           <div className="animate-fade-in">
             <span className="text-xs text-muted-foreground uppercase tracking-wider">Skills Selection</span>
             <h2 className="text-xl font-bold text-foreground mt-2 mb-2">Select your skills</h2>
-            <p className="text-muted-foreground text-sm mb-6">Choose 7–8 skills you're familiar with</p>
+            <p className="text-muted-foreground text-sm mb-6">Select 1 or more skills you're familiar with</p>
             <div className="flex flex-wrap gap-2 mb-8">
               {SKILLS_LIST.map((skill) => (
                 <button
